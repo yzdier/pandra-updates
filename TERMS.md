@@ -30,7 +30,7 @@ Never share your real name, address, school, phone number, passwords or photos. 
 
 Your name, outfit and settings are saved on your own device. When you play online, we use services made by Unity to connect players and carry voice. They make a random player ID for you and handle things like your internet address so the connection works. Unity has its own privacy policy for that. Your player name, outfit and moves are sent to the people in your room or server.
 
-We ask for your birth month and year once, and only keep your age group, not the date.
+We ask for your birthday once, and only keep your age group, not the date.
 
 ## Accounts
 

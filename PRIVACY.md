@@ -14,7 +14,7 @@ Pandra is a small free game. This page says what the game saves about you, why, 
 
 ## What is saved on your own device
 
-Your player name, outfit, settings, progress and age group. The game asks for your birth month and year once, uses them to work out your age group (under 13, 13 to 17, or 18 and up), and does not keep the date.
+Your player name, outfit, settings, progress and age group. The game asks for your birthday once, uses it to work out your age group (under 13, 13 to 17, or 18 and up), and does not keep the date.
 
 ## What is sent when you play online
 
